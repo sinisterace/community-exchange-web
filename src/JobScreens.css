@@ -1,0 +1,263 @@
+.job-backdrop {
+  position: absolute;
+  inset: 0;
+  background: #12122573;
+}
+.job-fields,
+.job-plan {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 10px;
+  color: #21202b;
+  font:
+    13px/1.4 Arial,
+    sans-serif;
+}
+.job-fields {
+  left: 240px;
+  top: 6px;
+  width: 850px;
+  height: 520px;
+  clip-path: inset(14px 41px 12px 13px round 9px);
+}
+.job-fields .job-value,
+.job-brand,
+.job-checkbox {
+  position: absolute;
+  background: white;
+  left: 397px;
+  top: 89px;
+  line-height: 25px;
+  width: 354px;
+  padding-left: 10px;
+}
+.job-fields .title-value {
+  top: 141px;
+}
+.job-fields .team-value {
+  top: 248px;
+}
+.job-fields .location-value {
+  top: 302px;
+  background: #f2f4f6;
+}
+.job-brand {
+  top: 332px;
+  left: 389px;
+  border-radius: 4px;
+  width: 251px;
+  height: 61px;
+  padding: 21px 0 0 5px;
+}
+.job-brand span {
+  display: block;
+  border: 1px solid #e2e2e6;
+  border-right: 0;
+  border-radius: 4px 0 0 4px;
+  height: 32px;
+  padding: 3px 10px;
+}
+.job-checkbox {
+  width: 259px;
+  top: 391px;
+  height: 125px;
+  left: 387px;
+  background: linear-gradient(white 65px, #f4f7f8 65px);
+}
+.job-checkbox:before {
+  content: '';
+  position: absolute;
+  top: 16px;
+  left: 8px;
+  height: 13px;
+  width: 13px;
+  border: 1px solid #dbdbe0;
+  border-radius: 3px;
+  background: white;
+}
+.template-menu,
+.location-menu {
+  position: absolute;
+  top: 119px;
+  left: 394px;
+  border: 1px solid #dddde6;
+  border-radius: 6px;
+  box-shadow: 0 4px 15px #17173626;
+  background: white;
+  overflow: hidden;
+}
+.template-menu {
+  width: 179px;
+  height: 85px;
+}
+.template-menu img {
+  position: absolute;
+  left: -16px;
+  top: -121px;
+}
+.location-menu {
+  top: 326px;
+  width: 230px;
+  display: grid;
+  font-size: 14px;
+}
+.location-menu > * {
+  padding: 9px 13px;
+}
+.location-menu span {
+  color: #646279;
+  background: #f4f5f8;
+}
+.location-menu b {
+  font-weight: 500;
+  background: #eeeefa;
+}
+.job-continue {
+  position: absolute;
+  top: 494px;
+  left: 748px;
+  width: 90px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: white;
+  background: #5b52cb;
+  border-radius: 6px;
+}
+.job-fields .job-continue {
+  top: 470px;
+  left: 705px;
+}
+.job-plan {
+  left: 220px;
+  top: -6px;
+  width: 860px;
+  height: 546px;
+  clip-path: inset(5px 5px 4px 7px round 9px);
+}
+.selected-plan {
+  position: absolute;
+  left: 272px;
+  top: 157px;
+  width: 566px;
+  height: 161px;
+  background: #6053c309;
+  border: 2px solid #645ad0;
+  color: #584ec1;
+  border-radius: 6px;
+  text-align: right;
+  padding: 10px;
+}
+.job-owner-progress,
+.job-owners,
+.job-result {
+  position: absolute;
+  top: 75px;
+  left: 268px;
+  background: white;
+  width: 577px;
+  height: 403px;
+  padding: 5px 6px;
+}
+.job-owner-progress {
+  top: 117px;
+  left: 16px;
+  width: 233px;
+  height: 216px;
+  color: #62616a;
+  font-size: 15px;
+}
+.job-owner-progress > * {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.job-owner-progress strong {
+  font-weight: 500;
+  color: #181732;
+}
+.job-owner-progress svg,
+.job-owner-progress em {
+  font: 13px Arial;
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  padding: 4px;
+  background: #ececef;
+  border-radius: 50%;
+}
+.job-owner-progress strong em {
+  background: #6156ca;
+  color: white;
+}
+.job-owners b,
+.job-owners div {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.job-owners b {
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+.job-owners div {
+  background: #f6f7f9;
+  padding: 13px 9px;
+  font-size: 14px;
+  border-bottom: 1px solid #fff;
+}
+.job-owners div span {
+  width: 211px;
+}
+.job-result {
+  height: 124px;
+}
+.job-result h3 {
+  font: 600 20px Arial;
+}
+.job-result h3 span {
+  color: white;
+  background: #d36100;
+  padding: 3px 7px;
+  font-size: 12px;
+  border-radius: 10px;
+  vertical-align: middle;
+}
+.job-result p {
+  margin-block: 4px;
+}
+.job-result div {
+  margin-bottom: 12px;
+}
+.job-result div span {
+  margin-right: 7px;
+  background: #f0f0f2;
+  border-radius: 15px;
+  padding: 3px 7px;
+}
+.job-result small {
+  font-size: 13px;
+  color: #515064;
+}
+
+.tour-screen[data-small='true'] .job-owners div {
+  font-size: 18px;
+}
+.tour-screen[data-small='true'] .job-result h3 {
+  font-size: 23px;
+}
+.tour-screen[data-small='true'] .job-result p,
+.tour-screen[data-small='true'] .job-result div,
+.tour-screen[data-small='true'] .job-result small {
+  font-size: 16px;
+}
+.tour-screen[data-small='true'] .job-result div {
+  margin-bottom: 6px;
+}
+.tour-screen[data-small='true'] .job-value {
+  font-size: 16px;
+}

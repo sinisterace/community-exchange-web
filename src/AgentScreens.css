@@ -1,0 +1,347 @@
+.agent-assistant,
+.personal-list,
+.agent-backdrop,
+.agent-chat {
+  position: absolute;
+  inset: 0;
+  background: white;
+  overflow: hidden;
+}
+.agent-assistant > img {
+  position: absolute;
+  top: -44px;
+}
+.agent-sidebar-base {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 103px;
+  width: 182px;
+  background: #fcfcfe;
+  overflow: hidden;
+}
+.agent-sidebar-base img {
+  position: absolute;
+  left: 0;
+  bottom: 14px;
+  clip-path: inset(586px 1125px 10px 6px);
+}
+.assistant-composer {
+  position: absolute;
+  left: 183px;
+  top: 348px;
+  height: 185px;
+  width: 900px;
+  overflow: hidden;
+  background: white;
+}
+.personal-list {
+  left: 180px;
+  padding-top: 44px;
+  border-left: 1px solid #eeeeef;
+}
+.agent-backdrop {
+  background: rgb(21 18 36 / 46%);
+}
+.agent-backdrop > img,
+.agent-review {
+  position: absolute;
+  border-radius: 13px;
+}
+.agent-manual {
+  left: 110px;
+  top: 20px;
+  clip-path: inset(15px 19px 16px 20px round 14px);
+}
+.agent-trigger {
+  left: 60px;
+  top: 20px;
+  clip-path: inset(24px 32px 27px 40px round 14px);
+}
+.agent-review {
+  left: 160px;
+  top: 5px;
+  clip-path: inset(12px 27px 16px 18px round 12px);
+  font-size: 15px;
+}
+.agent-review span {
+  position: absolute;
+
+  background: white;
+  line-height: 26px;
+  padding-left: 8px;
+  width: 574px;
+  left: 334px;
+}
+.agent-name {
+  top: 142px;
+}
+.agent-description {
+  top: 223px;
+}
+.agent-prompt {
+  position: absolute;
+  top: 325px;
+  left: 328px;
+  width: 589px;
+  background: white;
+  padding: 9px 12px;
+  line-height: 1.35;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.agent-next {
+  position: absolute;
+  left: 834px;
+  top: 450px;
+  width: 102px;
+  height: 34px;
+  background: #5a51c7;
+  color: white;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.agent-chat {
+  left: 182px;
+}
+.agent-chat > img {
+  position: absolute;
+  left: 63px;
+  top: 169px;
+}
+.agent-pick {
+  position: absolute;
+  top: 218px;
+  left: 87px;
+  width: 349px;
+  border: 1px solid #e1e0eb;
+  background: white;
+  border-radius: 7px;
+  box-shadow: 0 4px 15px #19113b28;
+  font-size: 16px;
+}
+.agent-pick small,
+.agent-pick > div {
+  display: block;
+  padding: 12px 16px;
+}
+.agent-pick small {
+  color: #625a77;
+}
+.agent-pick > div {
+  background: #efedff;
+  font-weight: 550;
+  height: 46px;
+}
+.agent-message {
+  position: absolute;
+  left: 76px;
+  top: 247px;
+  background: white;
+  border: 1px solid #dedde8;
+  border-radius: 9px;
+  width: 823px;
+  font-size: 16px;
+  padding: 18px;
+  box-shadow: 0 4px 7px #21133315;
+  height: 158px;
+}
+.agent-message b {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #edeaff;
+  color: #282354;
+  font-weight: 500;
+}
+.agent-message p {
+  margin-top: 10px;
+  color: #251d36;
+}
+.agent-message span {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  left: 751px;
+  top: 102px;
+  height: 36px;
+  width: 36px;
+  border-radius: 6px;
+  background: #5a51c7;
+  color: white;
+  transform: rotate(-90deg);
+}
+
+.assistant-composer img {
+  position: absolute;
+  left: -440px;
+  top: -116px;
+}
+.agent-assistant.condensed > img {
+  top: 220px;
+}
+.tour-mini .agent-assistant.condensed > img {
+  top: 322px;
+}
+.tour-mini .agent-assistant.condensed .agent-sidebar-base {
+  height: 81px;
+}
+.tour-mini .agent-assistant.condensed .assistant-composer {
+  top: 361px;
+}
+.agent-sidebar-base {
+  border-right: 1px solid #eee;
+}
+.agent-chat > img {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 0 238px, 148px 238px, 148px 226px, 0 226px);
+}
+.tour-screen[data-step='send'] .agent-chat > img {
+  clip-path: inset(0 0 176px);
+}
+.tour-screen[data-step='send'] .agent-message {
+  top: 247px;
+  height: 160px;
+}
+.personal-list > img {
+  clip-path: polygon(
+    0 0,
+    980px 0,
+    980px 11px,
+    991px 11px,
+    991px 37px,
+    1112px 37px,
+    1112px 11px,
+    980px 11px,
+    980px 49px,
+    100% 49px,
+    100% 100%,
+    0 100%
+  );
+}
+.tour-screen[data-step='continue'] .tour-note > i {
+  left: auto;
+  right: -6px;
+  top: 60px !important;
+}
+.tour-screen[data-step='continue'] .tour-note {
+  width: min(332px, 29%);
+  top: 44% !important;
+}
+.tour-screen:is([data-step='manual'], [data-step='use']) .tour-target:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 6px solid white;
+  border-radius: 5px;
+}
+
+.tour-screen[data-small='true'][data-step='continue'] .tour-note {
+  width: auto;
+  top: auto !important;
+}
+.tour-screen[data-small='true'][data-step='continue'] .agent-prompt {
+  width: min(589px, var(--reading-width));
+  left: auto;
+  right: 44px;
+  top: auto;
+  bottom: 78px;
+  font-size: 14px;
+  line-height: 1.27;
+}
+.tour-screen[data-small='true'][data-step='send'] .agent-message {
+  width: min(826px, var(--reading-width));
+  left: auto;
+  right: 246px;
+  top: auto;
+  bottom: 25px;
+  padding: 13px 12px 56px;
+  height: auto;
+  font-size: 14px;
+}
+.tour-screen[data-small='true'][data-step='send'] .agent-message span {
+  left: auto;
+  top: auto;
+  right: 8px;
+  bottom: 12px;
+}
+
+.tour-screen[data-small='true'][data-step='send'] .agent-chat > img {
+  top: 135px;
+  clip-path: inset(0 0 190px);
+}
+@media (max-width: 370px) {
+  .tour-screen[data-small='true'][data-step='continue'] .agent-prompt,
+  .tour-screen[data-small='true'][data-step='send'] .agent-message {
+    font-size: 13px;
+    line-height: 1.22;
+  }
+  .tour-screen[data-small='true'][data-step='send'] .agent-message p {
+    line-height: 1.32;
+    margin-top: 5px;
+  }
+}
+.tour-support {
+  flex-wrap: wrap;
+  column-gap: 24px;
+}
+.tour-support .tour-source {
+  margin-left: auto;
+}
+.tour-support details[open] {
+  flex-basis: 100%;
+  max-width: 100%;
+}
+.tour-support details[open] > p,
+.tour-support details[open] > ol {
+  max-width: 740px;
+}
+.tour-support .sample-prompt {
+  max-width: 790px;
+  padding: 0 0 12px;
+}
+.sample-prompt .actions {
+  margin-top: 12px;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+@media (max-width: 720px) {
+  .tour-support .tour-source {
+    margin-left: 0;
+  }
+  .tour-support details,
+  .tour-inline .tour-support details {
+    width: auto;
+    order: 0;
+  }
+}
+
+.signal-brief {
+  position: absolute;
+  left: 479px;
+  top: 180px;
+  background: white;
+  width: 644px;
+  height: 130px;
+  padding: 8px;
+  font:
+    16px/1.45 Arial,
+    sans-serif;
+}
+.signal-generate {
+  position: absolute;
+  left: 1001px;
+  top: 434px;
+  background: #5a51c7;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  width: 148px;
+  height: 36px;
+  gap: 6px;
+  font-size: 15px;
+}
